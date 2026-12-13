@@ -1,7 +1,7 @@
 /* العطوي البرجندي - service worker
    بيخزّن كل ملفات اللعبة عشان تشتغل من غير نت بعد أول تحميل.
    لو غيّرت أي ملف، غيّر رقم النسخة تحت (v1 -> v2) عشان الموبايل ينزّل الجديد. */
-const VERSION = 'attawi-v3';
+const VERSION = 'attawi-v4';
 
 const ASSETS = [
   './',
@@ -24,9 +24,17 @@ const ASSETS = [
 
 self.addEventListener('install', function (event) {
   event.waitUntil(
-    caches.open(VERSION)
-      .then(function (cache) { return cache.addAll(ASSETS); })
-      .then(function () { return self.skipWaiting(); })
+    caches.open(VERSION).then(function (cache) {
+      /* بنجيب كل ملف من الشبكة مباشرة (cache: 'reload') عشان مناخدش نسخة قديمة
+         من كاش المتصفح وقت التثبيت */
+      return Promise.all(ASSETS.map(function (u) {
+        return fetch(new Request(u, { cache: 'reload' }))
+          .then(function (res) {
+            if (res && (res.ok || res.type === 'opaque')) return cache.put(u, res);
+          })
+          .catch(function () {});
+      }));
+    }).then(function () { return self.skipWaiting(); })
   );
 });
 
