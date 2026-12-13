@@ -12,7 +12,7 @@
                   location.protocol === 'http:';  /* file:// بيتخطّى بهدوء */
     if (httpish) {
       window.addEventListener('load', function () {
-        navigator.serviceWorker.register('./sw.js').catch(function () { /* مش مشكلة */ });
+        navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).catch(function () { /* مش مشكلة */ });
       });
     }
   }

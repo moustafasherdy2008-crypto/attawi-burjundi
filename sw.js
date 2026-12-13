@@ -1,7 +1,7 @@
 /* العطوي البرجندي - service worker
    بيخزّن كل ملفات اللعبة عشان تشتغل من غير نت بعد أول تحميل.
    لو غيّرت أي ملف، غيّر رقم النسخة تحت (v1 -> v2) عشان الموبايل ينزّل الجديد. */
-const VERSION = 'attawi-v2';
+const VERSION = 'attawi-v3';
 
 const ASSETS = [
   './',
@@ -53,7 +53,7 @@ self.addEventListener('fetch', function (event) {
   /* فتح الصفحة نفسها: جرّب النت الأول، ولو مفيش نت هات المخزّن */
   if (req.mode === 'navigate') {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-store' })
         .then(function (res) {
           var copy = res.clone();
           caches.open(VERSION).then(function (c) { c.put(req, copy); });
