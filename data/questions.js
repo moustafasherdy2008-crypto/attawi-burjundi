@@ -95,4 +95,20 @@ window.QUESTIONS = [
   { id: "f_bodybuilding", q: "هل هو بطل كمال أجسام؟",     attr: "field", val: "bodybuilding", w: 1.6 },
   { id: "mr_olympia",     q: "هل كسب مستر أوليمبيا؟",      attr: "mr_olympia", w: 1.3 },
 
+  /* ---------- دفعة البحث (مشاهير السوشيال ميديا) ---------- */
+  {"id": "k_pranks", "q": "هل محتواه مقالب وتحديات؟", "attr": "content", "val": "pranks", "w": 1.4},
+  {"id": "k_food", "q": "هل محتواه أكل وتقييم مطاعم؟", "attr": "content", "val": "cooking", "w": 1.2},
+  {"id": "k_beauty", "q": "هل محتواه مكياج وتجميل؟", "attr": "content", "val": "beauty", "w": 1.2},
+  {"id": "k_family", "q": "هل محتواه عائلي مع أهله وأولاده؟", "attr": "content", "val": "family", "w": 1.2},
+  {"id": "k_fitness", "q": "هل محتواه لياقة بدنية وجيم؟", "attr": "content", "val": "fitness", "w": 1.2},
+  {"id": "k_religion", "q": "هل محتواه ديني؟", "attr": "content", "val": "religion", "w": 1.4},
+  {"id": "scope_global", "q": "هل هو مشهور عالميًا ومش من العالم العربي؟", "attr": "scope", "val": "global", "w": 1.4},
+  {"id": "country_sa", "q": "هل هو من السعودية؟", "attr": "country", "val": "السعودية", "w": 1.2},
+  {"id": "country_ae", "q": "هل هو من الإمارات؟", "attr": "country", "val": "الإمارات", "w": 1.1},
+  {"id": "country_jo", "q": "هل هو من الأردن؟", "attr": "country", "val": "الأردن", "w": 1.1},
+  {"id": "country_kw", "q": "هل هو من الكويت؟", "attr": "country", "val": "الكويت", "w": 1.1},
+  {"id": "country_iq", "q": "هل هو من العراق؟", "attr": "country", "val": "العراق", "w": 1.1},
+  {"id": "country_ma", "q": "هل هو من المغرب؟", "attr": "country", "val": "المغرب", "w": 1.1},
+  {"id": "age_young", "q": "هل هو شاب صغير في العشرينات؟", "attr": "age", "val": "شاب", "w": 1},
+  {"id": "age_senior", "q": "هل هو كبير في السن؟", "attr": "age", "val": "كبير", "w": 1}
 ];
