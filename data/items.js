@@ -108,6 +108,8 @@ window.ITEMS = [
   { name: "محمد شاكر",        cat: "person", a: { gender: "man", region: "egypt", arab: true, field: ["influencer"], platform: ["tiktok"], content: ["comedy", "entertainment"] } },
   { name: "سوزي الأردنية",    cat: "person", a: { gender: "woman", region: "arab", arab: true, field: ["influencer"], platform: ["tiktok", "instagram"], content: ["entertainment"] } },
 
+  { name: "تامر الجيار",      cat: "person", a: { gender: "man", region: "egypt", arab: true, field: ["influencer"], platform: ["tiktok"], content: ["cooking"] } },
+
   /* ---------- كمال أجسام ---------- */
   { name: "بيج رامي",         cat: "person", a: { gender: "man", region: "egypt", arab: true, field: ["bodybuilding"], platform: ["instagram"], content: ["sports"], mr_olympia: true } },
   { name: "الشحات مبروك",     cat: "person", a: { gender: "man", region: "egypt", arab: true, field: ["bodybuilding"], content: ["sports"], mr_olympia: false } },
