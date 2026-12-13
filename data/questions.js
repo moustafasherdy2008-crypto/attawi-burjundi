@@ -76,5 +76,20 @@ window.QUESTIONS = [
   { id: "vehicle",    q: "هل هو وسيلة مواصلات؟",         attr: "vehicle",    w: 1.4 },
   { id: "liquid",     q: "هل هو سائل؟",                  attr: "liquid",     w: 1.2 },
   { id: "hand",       q: "هل بتمسكه بإيدك؟",             attr: "hand",       w: 1.2 },
-  { id: "daily",      q: "هل بتستخدمه كل يوم؟",          attr: "daily",      w: 1.1 }
+  { id: "daily",      q: "هل بتستخدمه كل يوم؟",          attr: "daily",      w: 1.1 },
+  { id: "f_internet", q: "هل هو مشهور من الإنترنت (يوتيوبر أو تيك توكر أو ستريمر)؟", attr: "field", val: "influencer", w: 1.8 },
+  { id: "arab_person", q: "هل هو عربي؟",                 attr: "arab", w: 1.4 },
+  { id: "p_tiktok",    q: "هل بيعمل فيديوهات على تيك توك؟", attr: "platform", val: "tiktok", w: 1.4 },
+  { id: "p_youtube",   q: "هل عنده قناة على يوتيوب؟",     attr: "platform", val: "youtube", w: 1.4 },
+  { id: "p_instagram", q: "هل مشهور على إنستجرام؟",       attr: "platform", val: "instagram", w: 1.2 },
+  { id: "p_twitch",    q: "هل بيبث مباشر على تويتش؟",     attr: "platform", val: "twitch", w: 1.2 },
+  { id: "k_comedy",    q: "هل محتواه كوميدي؟",            attr: "content", val: "comedy", w: 1.4 },
+  { id: "k_education", q: "هل محتواه تعليمي؟",            attr: "content", val: "education", w: 1.4 },
+  { id: "k_gaming",    q: "هل محتواه ألعاب؟",             attr: "content", val: "gaming", w: 1.4 },
+  { id: "k_fashion",   q: "هل محتواه موضة وستايل؟",       attr: "content", val: "fashion", w: 1.2 },
+  { id: "k_sports",    q: "هل محتواه رياضة؟",             attr: "content", val: "sports", w: 1.2 },
+  { id: "k_cooking",   q: "هل محتواه طبخ؟",               attr: "content", val: "cooking", w: 1.2 },
+  { id: "k_entertain", q: "هل محتواه ترفيهي وتحديات؟",    attr: "content", val: "entertainment", w: 1.2 },
+  { id: "k_dance",     q: "هل محتواه رقص؟",               attr: "content", val: "dance", w: 1.1 }
+
 ];
