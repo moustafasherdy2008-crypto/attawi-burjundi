@@ -104,6 +104,18 @@ window.ITEMS = [
   { name: "كيم كارداشيان",    cat: "person", a: { gender: "woman", region: "north-america", field: ["influencer"], platform: ["instagram", "tiktok"], content: ["fashion"] } },
   { name: "جوردون رامزي",     cat: "person", a: { gender: "man", region: "europe", field: ["influencer"], platform: ["youtube", "instagram"], content: ["cooking"] } },
 
+  /* ---------- تيك توكرز مصريين وعرب (متحققين من المصادر) ---------- */
+  { name: "محمد شاكر",        cat: "person", a: { gender: "man", region: "egypt", arab: true, field: ["influencer"], platform: ["tiktok"], content: ["comedy", "entertainment"] } },
+  { name: "سوزي الأردنية",    cat: "person", a: { gender: "woman", region: "arab", arab: true, field: ["influencer"], platform: ["tiktok", "instagram"], content: ["entertainment"] } },
+
+  /* ---------- كمال أجسام ---------- */
+  { name: "بيج رامي",         cat: "person", a: { gender: "man", region: "egypt", arab: true, field: ["bodybuilding"], platform: ["instagram"], content: ["sports"], mr_olympia: true } },
+  { name: "الشحات مبروك",     cat: "person", a: { gender: "man", region: "egypt", arab: true, field: ["bodybuilding"], content: ["sports"], mr_olympia: false } },
+  { name: "عبد الحميد الجندي", cat: "person", a: { gender: "man", region: "egypt", arab: true, field: ["bodybuilding"], content: ["sports"], mr_olympia: false } },
+  { name: "أرنولد شوارزنجر",  cat: "person", a: { gender: "man", region: "europe", field: ["bodybuilding", "acting"], content: ["sports"], mr_olympia: true } },
+  { name: "روني كولمان",      cat: "person", a: { gender: "man", region: "north-america", field: ["bodybuilding"], content: ["sports"], mr_olympia: true } },
+  { name: "كريس بامستد",      cat: "person", a: { gender: "man", region: "north-america", field: ["bodybuilding"], platform: ["instagram", "youtube"], content: ["sports"], mr_olympia: true } },
+
 /* ---------- أشياء ---------- */
   { name: "تليفون",       cat: "thing", a: { size: "small", electronic: true, hand: true, daily: true, color: ["black", "white"] } },
   { name: "لابتوب",       cat: "thing", a: { size: "medium", electronic: true, hand: true, daily: true, color: ["gray", "black"] } },

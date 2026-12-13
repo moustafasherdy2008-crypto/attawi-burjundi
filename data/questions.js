@@ -90,6 +90,9 @@ window.QUESTIONS = [
   { id: "k_sports",    q: "هل محتواه رياضة؟",             attr: "content", val: "sports", w: 1.2 },
   { id: "k_cooking",   q: "هل محتواه طبخ؟",               attr: "content", val: "cooking", w: 1.2 },
   { id: "k_entertain", q: "هل محتواه ترفيهي وتحديات؟",    attr: "content", val: "entertainment", w: 1.2 },
-  { id: "k_dance",     q: "هل محتواه رقص؟",               attr: "content", val: "dance", w: 1.1 }
+  { id: "k_dance",     q: "هل محتواه رقص؟",               attr: "content", val: "dance", w: 1.1 },
+
+  { id: "f_bodybuilding", q: "هل هو بطل كمال أجسام؟",     attr: "field", val: "bodybuilding", w: 1.6 },
+  { id: "mr_olympia",     q: "هل كسب مستر أوليمبيا؟",      attr: "mr_olympia", w: 1.3 },
 
 ];

@@ -50,7 +50,7 @@
     this.order = [];
     this.rejected = {};
     this.maxQuestions = config.maxQuestions || 22;
-    this.guessAt = config.guessAt || 0.74;
+    this.guessAt = config.guessAt || 0.8;
   }
 
   GuessEngine.prototype.reset = function () {
@@ -147,8 +147,13 @@
     if (this.order.length >= this.maxQuestions) return true;
     var first = r[0].p;
     var second = r.length > 1 ? r[1].p : 0;
-    if (first >= 0.9) return true;
-    if (first >= this.guessAt && first >= second * 2.4) return true;
+    var rejected = 0, k;
+    for (k in this.rejected) if (Object.prototype.hasOwnProperty.call(this.rejected, k)) rejected++;
+    /* بعد تخمين غلط بنشدّد الشرط: نسأل أكتر بدل ما نخمّن تاني بثقة ضعيفة */
+    var minP = this.guessAt + (rejected ? 0.06 : 0);
+    var ratio = rejected ? 3.0 : 2.6;
+    if (!rejected && first >= 0.93) return true;
+    if (first >= minP && first >= second * ratio) return true;
     if (!this.nextQuestion()) return true;
     return false;
   };
