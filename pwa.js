@@ -87,4 +87,25 @@
       hide();
     });
   }
+
+  /* --- 3) تحديث النسخة: لما ينزل إصدار جديد بنقوله للاعب بدل ما يفضل على القديم --- */
+  if ('serviceWorker' in navigator) {
+    var banner = document.getElementById('updateBanner');
+    var reloadBtn = document.getElementById('btnReload');
+    if (banner) {
+      var hadController = !!navigator.serviceWorker.controller;
+      var showUpdate = function () { banner.hidden = false; };
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (hadController) showUpdate();
+      });
+      if (reloadBtn) reloadBtn.addEventListener('click', function () { location.reload(); });
+      navigator.serviceWorker.ready.then(function (reg) {
+        var check = function () { try { reg.update(); } catch (e) {} };
+        if (reg.waiting || reg.installing) showUpdate();
+        window.addEventListener('focus', check);
+        document.addEventListener('visibilitychange', function () { if (!document.hidden) check(); });
+        check();
+      }).catch(function () {});
+    }
+  }
 })();
